@@ -120,7 +120,7 @@ onMounted(load)
         <VButton :disabled="!dirty || saving" @click="reset">撤销</VButton>
         <VButton
           v-permission="['system:plugins:manage']"
-          type="secondary"
+          color="secondary"
           :disabled="!dirty"
           :loading="saving"
           @click="save"
